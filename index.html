@@ -4,14 +4,36 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Nest Digital | Home</title>
+
+  <!-- Bootstrap CSS -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom styling -->
+  <style>
+    .carousel-item img {
+      width: 100%;
+      height: 450px;
+      object-fit: cover;
+    }
+
+    .card-img-top {
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .carousel-caption h5 {
+      font-weight: bold;
+    }
+  </style>
 </head>
+
 <body>
 
+<!-- Navbar -->
 <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
   <div class="container">
     <a class="navbar-brand d-flex align-items-center" href="index.html">
-      <img src="https://tse4.mm.bing.net/th/id/OIP.PnWsuCYH_-aG1lsYb4TUvgHaEK?pid=Api&P=0&h=180" alt="Nest Digital Logo" width="40" class="me-2">
+      <img src="images/logo.jpeg" alt="Nest Digital Logo" width="40" class="me-2">
       Nest Digital
     </a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
@@ -21,110 +43,90 @@
       <ul class="navbar-nav ms-auto">
         <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
         <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-        <li class="nav-item">
-  <a class="nav-link" href="services.html">Services</a>
-</li>
-          <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="service-software.html">Software Development</a></li>
-            <li><a class="dropdown-item" href="service-cloud.html">Cloud & DevOps</a></li>
-            <li><a class="dropdown-item" href="service-ai.html">AI & Analytics</a></li>
-            <li><a class="dropdown-item" href="service-cyber.html">Cyber Security</a></li>
-          </ul>
-        </li>
+        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
         <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
       </ul>
     </div>
   </div>
 </nav>
 
-<!-- Carousel -->
-<div id="homeCarousel" class="carousel slide" data-bs-ride="carousel">
+<!-- Homepage Carousel -->
+<div id="homeCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000">
   <div class="carousel-inner">
     <div class="carousel-item active">
-      <img src="https://tse3.mm.bing.net/th/id/OIP.cyCE24AG44TvtgPL6yM8iAHaDF?pid=Api&P=0&h=180" alt="Digital Solutions">
+      <img src="images/corousel1.jpg" class="d-block w-100" alt="Tech Solutions">
     </div>
     <div class="carousel-item">
-      <img src="https://tse3.mm.bing.net/th/id/OIP.tHX6jwIfhenSMnu48jEh9QHaEK?pid=Api&P=0&h=90" class="d-block w-90" alt="Technology">
+      <img src="images/corousel2.jpg" class="d-block w-100" alt="Innovation">
     </div>
     <div class="carousel-item">
-      <img src="https://tse3.mm.bing.net/th/id/OIP.erQPoh6YAJFU1xjObNw4zQHaD1?pid=Api&P=0&h=80" class="d-block w-90" alt="Innovation">
+      <img src="images/corousel3.jpg" class="d-block w-100" alt="Digital Transformation">
     </div>
   </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#homeCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#homeCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
 </div>
 
-
-
+<!-- Welcome Section -->
 <section class="container my-5 text-center">
   <h1 class="mb-3">Welcome to Nest Digital</h1>
-
   <p class="lead mb-4">
     Nest Digital is a global digital engineering and technology solutions company, enabling businesses to transform and innovate through advanced digital capabilities.
   </p>
-
   <p>
-    We specialize in delivering end-to-end digital transformation services that help organizations enhance operational efficiency, improve customer experience, and achieve sustainable growth. With strong domain expertise and cutting-edge technologies, Nest Digital partners with enterprises across industries to build secure, scalable, and future-ready solutions.
+    We specialize in delivering end-to-end digital transformation services that help organizations enhance operational efficiency, improve customer experience, and achieve sustainable growth.
   </p>
-
   <p>
-    Our solutions span software development, cloud computing, artificial intelligence, data analytics, and cyber security—empowering businesses to stay competitive in a rapidly evolving digital world.
+    Our solutions span software development, cloud computing, artificial intelligence, data analytics, and cyber security.
   </p>
 </section>
 
-
-
+<!-- Industries We Serve Carousel -->
 <section class="container my-5">
   <h2 class="text-center mb-4">Industries We Serve</h2>
-  <p class="text-center lead mb-4">
-    We deliver digital solutions across multiple industries, enabling innovation and operational excellence.
-  </p>
-
-  <div id="industriesCarousel" class="carousel slide" data-bs-ride="carousel">
+  <div id="industriesCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000">
     <div class="carousel-inner">
-
       <div class="carousel-item active">
-        <img src="https://tse2.mm.bing.net/th/id/OIP.0YAtsM0oz4wv2G2fOzwHdwHaE7?pid=Api&P=0&h=100" class="d-block w-95" alt="Aerospace">
-        <div class="carousel-caption bg-dark bg-opacity-50 rounded">
-          <h5>Aerospace & Defence</h5>
+        <img src="images/aerospace.jpg" class="d-block w-100" alt="Aerospace & Defense">
+        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+          <h5>Aerospace & Defense</h5>
         </div>
       </div>
-
       <div class="carousel-item">
-        <img src="https://sp.yimg.com/ib/th/id/OIP.EPTx1LwNZiemGNOuq2GzEAHaE7?pid=Api&w=148&h=148&c=7&dpr=2&rs=1" class="d-block w-95" alt="Healthcare">
-        <div class="carousel-caption bg-dark bg-opacity-50 rounded">
+        <img src="images/healthcare.jpg" class="d-block w-100" alt="Healthcare">
+        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
           <h5>Healthcare</h5>
         </div>
       </div>
-
       <div class="carousel-item">
-        <img src="https://tse4.mm.bing.net/th/id/OIP.MLnTnBWC-IZHcT7IthCcgAHaEs?pid=Api&P=0&h=100" class="d-block w-95" alt="Mobility">
-        <div class="carousel-caption bg-dark bg-opacity-50 rounded">
+        <img src="images/mobility.jpg" class="d-block w-100" alt="Mobility">
+        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
           <h5>Mobility</h5>
         </div>
       </div>
-
       <div class="carousel-item">
-        <img src="https://tse4.mm.bing.net/th/id/OIP.YKiBAHLkql0fakGFXcL-5gHaE8?pid=Api&P=0&h=100" class="d-block w-95" alt="Industrial">
-        <div class="carousel-caption bg-dark bg-opacity-50 rounded">
+        <img src="images/industrial.jpg" class="d-block w-100" alt="Industrial & Manufacturing">
+        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
           <h5>Industrial & Manufacturing</h5>
         </div>
       </div>
-
       <div class="carousel-item">
-        <img src="https://tse4.mm.bing.net/th/id/OIP.q_OhjCxnQEaa2CsdS2oA4AHaE7?pid=Api&P=0&h=100" class="d-block w-95" alt="Banking">
-        <div class="carousel-caption bg-dark bg-opacity-50 rounded">
+        <img src="images/banking.jpg" class="d-block w-100" alt="Banking & Financial Services">
+        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
           <h5>Banking & Financial Services</h5>
         </div>
       </div>
-
       <div class="carousel-item">
-        <img src="https://tse3.mm.bing.net/th/id/OIP.OMx_WLtppclEzPINTH9_hwHaE8?pid=Api&P=0&h=100" class="d-block w-95" alt="Insurance">
-        <div class="carousel-caption bg-dark bg-opacity-50 rounded">
+        <img src="images/insurance.jpg" class="d-block w-100" alt="Insurance">
+        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
           <h5>Insurance</h5>
         </div>
       </div>
-
     </div>
-
     <button class="carousel-control-prev" type="button" data-bs-target="#industriesCarousel" data-bs-slide="prev">
       <span class="carousel-control-prev-icon"></span>
     </button>
@@ -134,15 +136,16 @@
   </div>
 </section>
 
+<!-- Services Cards -->
 <section class="container my-5">
   <div class="row">
     <div class="col-md-4">
       <a href="service-software.html" class="text-decoration-none text-dark">
         <div class="card h-100">
-          <img src="https://tse3.mm.bing.net/th/id/OIP.cyCE24AG44TvtgPL6yM8iAHaDF?pid=Api&P=0&h=180" class="card-img-top">
+          <img src="images/software.jpg" class="card-img-top" alt="Software Development">
           <div class="card-body">
             <h5 class="card-title">Software Development</h5>
-            <p class="card-text">Custom software solutions for enterprises.</p>
+            <p class="card-text">Custom enterprise solutions.</p>
           </div>
         </div>
       </a>
@@ -150,10 +153,10 @@
     <div class="col-md-4">
       <a href="service-cloud.html" class="text-decoration-none text-dark">
         <div class="card h-100">
-          <img src="https://tse3.mm.bing.net/th/id/OIP.tHX6jwIfhenSMnu48jEh9QHaEK?pid=Api&P=0&h=180" class="card-img-top">
+          <img src="images/cloud.jpg" class="card-img-top" alt="Cloud & DevOps">
           <div class="card-body">
             <h5 class="card-title">Cloud & DevOps</h5>
-            <p class="card-text">Secure and scalable cloud solutions.</p>
+            <p class="card-text">Secure scalable cloud solutions.</p>
           </div>
         </div>
       </a>
@@ -161,10 +164,10 @@
     <div class="col-md-4">
       <a href="service-ai.html" class="text-decoration-none text-dark">
         <div class="card h-100">
-          <img src="https://tse3.mm.bing.net/th/id/OIP.erQPoh6YAJFU1xjObNw4zQHaD1?pid=Api&P=0&h=180" class="card-img-top">
+          <img src="images/ai.jpg" class="card-img-top" alt="AI & Analytics">
           <div class="card-body">
             <h5 class="card-title">AI & Analytics</h5>
-            <p class="card-text">Data-driven intelligence for businesses.</p>
+            <p class="card-text">Intelligent data solutions.</p>
           </div>
         </div>
       </a>
@@ -172,10 +175,13 @@
   </div>
 </section>
 
+<!-- Footer -->
 <footer class="bg-dark text-white text-center p-3">
-  <p>© 2025 Nest Digital. All Rights Reserved.</p>
+  © 2025 Nest Digital. All Rights Reserved.
 </footer>
 
+<!-- Bootstrap JS -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
 </body>
 </html>
